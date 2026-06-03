@@ -1,0 +1,6 @@
+{
+  "name": "Express Prisma Auth System",
+  "description": "A complete authentication system built with Express.js, Prisma ORM, PostgreSQL, bcrypt password hashing, and JWT verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
